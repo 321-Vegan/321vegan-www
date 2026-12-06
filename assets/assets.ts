@@ -35,13 +35,14 @@ import petaCF from "./labels/label-peta-cruelty-free.webp";
 import vLabel from "./labels/label-v-label.webp";
 import veganSociety from "./labels/label-vegan-society.webp";
 
-import anonymousForTheVoiceless from "./resources/associations/asso-anonymous-for-the-voiceless.webp";
 import asmAsso from "./resources/associations/asso-animal-save-movement.webp";
 import coexister from "./resources/associations/asso-coexister.webp";
 import futurAsso from "./resources/associations/asso-futur.webp";
 import gardiensDesFelins from "./resources/associations/asso-gardiens-des-felins.webp";
 import groingroin from "./resources/associations/asso-groingroin.webp";
 import L214 from "./resources/associations/asso-l214.webp";
+// TODO: décommenter quand le collectif aura envoyé un logo en meilleure qualité
+// import liberationTotale from "./resources/associations/asso-liberation-totale.webp";
 import nosViventia from "./resources/associations/asso-nos-viventia.webp";
 import paz from "./resources/associations/asso-paz.webp";
 import refugeAnimaliste from "./resources/associations/asso-refuges-animalistes.webp";
@@ -670,14 +671,15 @@ export const resourceCategoriesData: ResourceCategoriesDataType[] = [
 ];
 
 export const resourcesData: ResourcesDataType[] = [
-  {
-    category_slug: "associations",
-    name: "Anonymous for the Voiceless",
-    description:
-      "Anonymous for the Voiceless est un mouvement de défense des droits des animaux avec une position abolitionniste. Les activistes sensibilisent le public dans la rue notamment en montrant des images de l'exploitation animale.",
-    link: "https://anonymousforthevoiceless.org",
-    logo: anonymousForTheVoiceless,
-  },
+  // TODO: décommenter quand le collectif aura envoyé un logo en meilleure qualité
+  // {
+  //   category_slug: "associations",
+  //   name: "Collectif pour la Libération Totale",
+  //   description:
+  //     "Le Collectif pour la Libération Totale est un collectif antispéciste basé à Paris qui milite pour une justice sociale animale radicale. Il soutient, agit et dérange à travers des campagnes locales et globales.",
+  //   link: "https://www.instagram.com/collectif.liberation.totale/",
+  //   logo: liberationTotale,
+  // },
   {
     category_slug: "associations",
     name: "L214 Éthique & Animaux",
