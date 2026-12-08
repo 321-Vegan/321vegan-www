@@ -674,7 +674,7 @@ export const resourcesData: ResourcesDataType[] = [
     category_slug: "associations",
     name: "Collectif pour la Libération Totale",
     description:
-      "Le Collectif pour la Libération Totale est un collectif antispéciste basé à Paris qui milite pour une justice sociale animale radicale. Il soutient, agit et dérange à travers des campagnes locales et globales.",
+      "Collectif Anarchiste Antispéciste Radical pour la justice sociale et animale 🏴<br />On soutient, on agit et on dérange ✊<br />📍Paris",
     link: "https://www.instagram.com/collectif.liberation.totale/",
     logo: liberationTotale,
   },
