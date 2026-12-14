@@ -3,6 +3,7 @@ import { pageMetadata } from "@/app/lib/metadata";
 
 import AppStoresCta from "@/app/ui/components/AppStoresCta";
 import ResourceCategoriesList from "@/app/ui/resources/ResourceCategoriesList";
+import RemarksDownloadCard from "@/app/ui/resources/RemarksDownloadCard";
 
 export const metadata: Metadata = pageMetadata({
   title: "Ressources antispécistes",
@@ -75,6 +76,19 @@ export default function Page() {
                 .
               </p>
             </div>
+          </section>
+
+          <section
+            aria-labelledby="remarques-heading"
+            className="scroll-mt-20 mb-16"
+          >
+            <h2
+              id="remarques-heading"
+              className="text-2xl font-semibold text-brand-600 mb-8 font-title"
+            >
+              Répondre aux remarques
+            </h2>
+            <RemarksDownloadCard />
           </section>
 
           <section id="resources" className="scroll-mt-20">
