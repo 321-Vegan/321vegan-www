@@ -1,6 +1,6 @@
-"use server";
 import { isAxiosError } from "axios";
 import axiosInstance from "@/app/utils/axiosInstance";
+import { logError } from "@/app/utils/log-error";
 import {
   PartnerDataType,
   AdditiveDataType,
@@ -13,7 +13,7 @@ export const fetchPartners = async (): Promise<PartnerDataType[]> => {
     const { data } = await axiosInstance.get("/partners");
     return data;
   } catch (error) {
-    console.error("Error fetching partners:", error);
+    logError("Error fetching partners", error);
     return [];
   }
 };
@@ -23,7 +23,7 @@ export const fetchAdditives = async (): Promise<AdditiveDataType[]> => {
     const { data } = await axiosInstance.get("/additives");
     return data;
   } catch (error) {
-    console.error("Error fetching additives:", error);
+    logError("Error fetching additives", error);
     return [];
   }
 };
@@ -37,7 +37,7 @@ export const fetchRestaurant = async (
     return data;
   } catch (error) {
     if (!isAxiosError(error) || error.response?.status !== 404)
-      console.error("Error fetching restaurant:", error);
+      logError("Error fetching restaurant", error);
     return null;
   }
 };
@@ -53,7 +53,7 @@ export const fetchRestaurantSelection = async (
     return data;
   } catch (error) {
     if (!isAxiosError(error) || error.response?.status !== 404)
-      console.error("Error fetching restaurant selection:", error);
+      logError("Error fetching restaurant selection", error);
     return null;
   }
 };

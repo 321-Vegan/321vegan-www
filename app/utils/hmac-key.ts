@@ -1,7 +1,8 @@
 import crypto from "crypto";
-import { ALTCHA_SECRET } from "@/constants";
 
 export function generateHmacKey() {
-  const hmac = crypto.createHmac("sha256", ALTCHA_SECRET);
-  return hmac.digest("hex");
+  // No fallback: with a publicly known secret, anyone could forge a captcha
+  const secret = process.env.ALTCHA_SECRET;
+  if (!secret) throw new Error("ALTCHA_SECRET is not set");
+  return crypto.createHmac("sha256", secret).digest("hex");
 }

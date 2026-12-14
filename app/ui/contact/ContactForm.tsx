@@ -16,6 +16,8 @@ const ContactForm = () => {
   } = useForm<ContactFormData>();
   const altchaRef = useRef<HTMLInputElement | null>(null);
   const [captcha, setCaptcha] = useState<string | null>(null);
+  // Changing the key remounts the widget: a solved captcha only works once
+  const [captchaKey, setCaptchaKey] = useState<number>(0);
   const [isPending, setIsPending] = useState<boolean>(false);
 
   async function onSubmit(data: ContactFormData) {
@@ -24,6 +26,8 @@ const ContactForm = () => {
       "Envoi du message. Veuillez patienter..."
     );
     const res = await contactMeAction(captcha, data);
+    setCaptcha(null);
+    setCaptchaKey((key) => key + 1);
     toast.dismiss(loadingToast);
     setIsPending(false);
     if (res.success) {
@@ -233,7 +237,11 @@ const ContactForm = () => {
         </div>
 
         <div className="col-span-full [&_.altcha-checkbox]:accent-brand-300">
-          <Altcha ref={altchaRef} onStateChange={setCaptcha} />
+          <Altcha
+            key={captchaKey}
+            ref={altchaRef}
+            onStateChange={setCaptcha}
+          />
         </div>
       </div>
 

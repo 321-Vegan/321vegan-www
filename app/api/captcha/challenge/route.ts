@@ -1,6 +1,9 @@
 import { createChallenge } from "altcha-lib";
 import { NextResponse } from "next/server";
 import { generateHmacKey } from "@/app/utils/hmac-key";
+import { logError } from "@/app/utils/log-error";
+
+const CHALLENGE_LIFETIME_MS = 10 * 60 * 1000;
 
 export async function GET() {
   try {
@@ -10,6 +13,7 @@ export async function GET() {
       algorithm: "SHA-256",
       maxnumber: 50000,
       saltLength: 20,
+      expires: new Date(Date.now() + CHALLENGE_LIFETIME_MS),
     });
 
     return NextResponse.json({
@@ -19,6 +23,10 @@ export async function GET() {
       signature,
     });
   } catch (err) {
-    return NextResponse.json({ error: err }, { status: 500 });
+    logError("Error creating captcha challenge", err);
+    return NextResponse.json(
+      { error: "Captcha unavailable" },
+      { status: 500 },
+    );
   }
 }
