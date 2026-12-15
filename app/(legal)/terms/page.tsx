@@ -97,7 +97,13 @@ export default function Page() {
                   éléments accessibles sur le{" "}
                   <span className="font-bold">Site</span>, notamment les textes,
                   images, graphismes, logos, vidéos, architecture, icônes et
-                  sons.
+                  sons. Seule exception&nbsp;: la base de données des produits
+                  de l&apos;application, diffusée sous licence libre ODbL
+                  (voir les{" "}
+                  <Link href="/cgu" className="border-b border-current/60">
+                    CGU de l&apos;application
+                  </Link>
+                  , article 9).
                 </p>
                 <p className="mb-2">
                   Toute reproduction, représentation, modification, publication,

@@ -89,6 +89,10 @@ const nextConfig: NextConfig = {
         source: "/kit-de-communication",
         destination: "/communication-kit",
       },
+      {
+        source: "/donnees-ouvertes",
+        destination: "/open-data",
+      },
     ];
   },
 };

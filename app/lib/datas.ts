@@ -1,11 +1,13 @@
 import { isAxiosError } from "axios";
 import axiosInstance from "@/app/utils/axiosInstance";
 import { logError } from "@/app/utils/log-error";
+import { OPEN_DATA_METADATA_URL } from "@/constants/index";
 import {
   PartnerDataType,
   AdditiveDataType,
   RestaurantDataType,
   RestaurantSelectionDataType,
+  OpenDataMetadataType,
 } from "@/types/definitions";
 
 export const fetchPartners = async (): Promise<PartnerDataType[]> => {
@@ -57,3 +59,19 @@ export const fetchRestaurantSelection = async (
     return null;
   }
 };
+
+// Null when the file can't be read: the page still offers the download.
+// Rebuilt once a month: read again every hour.
+export const fetchOpenDataMetadata =
+  async (): Promise<OpenDataMetadataType | null> => {
+    try {
+      const response = await fetch(OPEN_DATA_METADATA_URL, {
+        next: { revalidate: 3600 },
+      });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return await response.json();
+    } catch (error) {
+      logError("Error fetching open data metadata", error);
+      return null;
+    }
+  };

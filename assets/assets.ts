@@ -129,6 +129,11 @@ export const sitemapData: SitmapDataType[] = [
     label: "Kit de communication",
     category: "general",
   },
+  {
+    url: "/donnees-ouvertes",
+    label: "Données ouvertes",
+    category: "resources",
+  },
   { url: "/contact", label: "Contact", category: "support" },
   {
     url: "/politique-de-confidentialite",

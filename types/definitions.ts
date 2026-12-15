@@ -264,3 +264,12 @@ export type RestaurantSelectionDataType = {
   accepted_count: number | null;
   items: RestaurantSelectionItemDataType[];
 };
+
+// Description of the products database published as open data, written next
+// to it every month by 321vegan-api (scripts/publish_open_data.py)
+export type OpenDataMetadataType = {
+  updated_at: string;
+  size: number;
+  products: number;
+  brands: number;
+};

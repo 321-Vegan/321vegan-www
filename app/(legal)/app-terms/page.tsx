@@ -46,7 +46,9 @@ export default function Page() {
                   proposant des options véganes (restaurants, cafés,
                   épiceries, food trucks, hébergements…). L&apos;utilisation
                   de l&apos;application vaut acceptation des présentes
-                  conditions.
+                  conditions. En créant un compte, nécessaire pour
+                  contribuer, vous acceptez les présentes conditions,
+                  notamment l&apos;article 7 sur les contributions.
                 </p>
               </div>
             </section>
@@ -58,9 +60,10 @@ export default function Page() {
               <div className="prose text-gray-600 mb-5 leading-relaxed">
                 <p>
                   L&apos;application est accessible gratuitement. La création
-                  d&apos;un compte est facultative. Certaines fonctionnalités
-                  (thèmes personnalisés, badge de soutien) sont réservées aux
-                  abonné&middot;e&middot;s.
+                  d&apos;un compte est facultative. Certains avantages sont
+                  réservés aux abonné&middot;e&middot;s&nbsp;: Nutri-Score et
+                  Green-Score sans limite, thèmes personnalisés, badge de
+                  soutien et code ami personnalisé.
                 </p>
                 <Admonition variant="indigo">
                   <p className="text-sm">
@@ -227,10 +230,11 @@ export default function Page() {
               <div className="prose text-gray-600 mb-5 leading-relaxed">
                 <p>
                   Avec un compte, vous pouvez enrichir l&apos;application&nbsp;:
-                  noter et commenter des lieux, indiquer le prix payé, envoyer
-                  des photos, ajouter des lieux, proposer des modifications et
-                  créer des sélections de lieux à partager ou à rendre
-                  publiques.
+                  envoyer des produits (code-barres, nom, marque, photos),
+                  noter et commenter des produits et des lieux, indiquer le
+                  prix payé, envoyer des photos, ajouter des lieux, proposer
+                  des modifications et créer des sélections de lieux à
+                  partager ou à rendre publiques.
                 </p>
                 <div className="bg-gray-50 rounded-lg p-6 my-2">
                   <ul className="space-y-4 text-gray-600 leading-relaxed">
@@ -241,7 +245,98 @@ export default function Page() {
                       />
                       <span>
                         <span className="font-semibold">
-                          Licence d&apos;utilisation&nbsp;:
+                          Une participation libre&nbsp;:
+                        </span>{" "}
+                        toute contribution est facultative et bénévole. Elle
+                        ne crée aucune obligation (ni quantité, ni délai, ni
+                        régularité). Vous pouvez arrêter à tout moment, sans prévenir&nbsp;;
+                      </span>
+                    </li>
+                    <li className="flex gap-3">
+                      <Check
+                        className="size-6 text-blue-500 shrink-0"
+                        strokeWidth={1}
+                      />
+                      <span>
+                        <span className="font-semibold">
+                          Produits envoyés&nbsp;:
+                        </span>{" "}
+                        les informations de produits que vous envoyez
+                        (code-barres, nom, marque, statut…) peuvent être
+                        intégrées à la base de données des produits, diffusée
+                        sous licence libre ODbL (voir l&apos;article 9). Vous
+                        accordez à {owner.name}, gratuitement, pour le monde
+                        entier et pour toute la durée des droits, le droit non
+                        exclusif de les reproduire, de les représenter, de les
+                        adapter (correction, traduction) et de les intégrer à
+                        cette base, de les exploiter dans l&apos;application,
+                        sur ses autres supports et dans le cadre de ses
+                        activités, y compris commerciales, et de les diffuser
+                        sous cette licence, qui permet à chacun&middot;e de
+                        les réutiliser. Les photos de produits n&apos;en font
+                        pas partie&nbsp;: elles relèvent de la licence sur vos
+                        photos ci-dessous. Ce droit peut être transmis à toute
+                        personne qui reprendrait l&apos;exploitation de
+                        l&apos;application et subsiste après la suppression de
+                        votre compte&nbsp;;
+                      </span>
+                    </li>
+                    <li className="flex gap-3">
+                      <Check
+                        className="size-6 text-blue-500 shrink-0"
+                        strokeWidth={1}
+                      />
+                      <span>
+                        <span className="font-semibold">Sources&nbsp;:</span>{" "}
+                        n&apos;envoyez que ce que vous constatez vous-même,
+                        sur l&apos;emballage du produit ou dans une réponse de
+                        la marque. Vous garantissez que vos contributions ne
+                        sont pas copiées d&apos;une autre base de données,
+                        d&apos;une autre application ou d&apos;un autre site,
+                        sauf autorisation de son titulaire ou licence
+                        compatible avec l&apos;ODbL, comme celle
+                        d&apos;Open Food Facts&nbsp;;
+                      </span>
+                    </li>
+                    <li className="flex gap-3">
+                      <Check
+                        className="size-6 text-blue-500 shrink-0"
+                        strokeWidth={1}
+                      />
+                      <span>
+                        <span className="font-semibold">Publication&nbsp;:</span>{" "}
+                        la décision de publier un produit, et le statut
+                        affiché, appartiennent à {owner.name} seul, qui peut
+                        corriger, compléter ou refuser une contribution&nbsp;;
+                      </span>
+                    </li>
+                    <li className="flex gap-3">
+                      <Check
+                        className="size-6 text-blue-500 shrink-0"
+                        strokeWidth={1}
+                      />
+                      <span>
+                        <span className="font-semibold">
+                          Aide à la vérification&nbsp;:
+                        </span>{" "}
+                        un accès aux outils de vérification ou de modération
+                        peut être proposé à certaines personnes, selon des
+                        critères définis par {owner.name}. Il ne change rien à
+                        ce qui précède&nbsp;: il reste facultatif et bénévole
+                        , n&apos;est assorti d&apos;aucune
+                        obligation, et peut être abandonné à tout moment ou
+                        retiré par {owner.name}, notamment si les
+                        vérifications ne sont pas exploitables&nbsp;;
+                      </span>
+                    </li>
+                    <li className="flex gap-3">
+                      <Check
+                        className="size-6 text-blue-500 shrink-0"
+                        strokeWidth={1}
+                      />
+                      <span>
+                        <span className="font-semibold">
+                          Licence sur vos avis, photos et lieux&nbsp;:
                         </span>{" "}
                         vous restez propriétaire de vos textes et de vos
                         photos, et vous accordez à {owner.name}, gratuitement
@@ -264,8 +359,9 @@ export default function Page() {
                         disposer de l&apos;autorisation de leur
                         auteur&middot;ice. Il est interdit d&apos;envoyer des
                         photos trouvées sur Internet (Google Maps, réseaux
-                        sociaux, site de l&apos;établissement, autres
-                        guides…) sans l&apos;autorisation expresse de leur
+                        sociaux, site de l&apos;établissement ou de la marque,
+                        autres guides ou applications…) sans
+                        l&apos;autorisation expresse de leur
                         titulaire. Vous vous engagez également à ne pas y
                         montrer de personne reconnaissable sans son
                         accord&nbsp;;
@@ -297,8 +393,9 @@ export default function Page() {
                         </span>{" "}
                         propos injurieux, diffamatoires, discriminatoires ou
                         haineux, informations personnelles sur des tiers,
-                        publicité, contenus sans rapport avec le lieu ou
-                        portant atteinte aux droits d&apos;autrui&nbsp;;
+                        publicité, contenus sans rapport avec le lieu ou le
+                        produit concerné ou portant atteinte aux droits
+                        d&apos;autrui&nbsp;;
                       </span>
                     </li>
                     <li className="flex gap-3">
@@ -366,7 +463,10 @@ export default function Page() {
                         photos à tout moment. Si vous supprimez votre compte,
                         vos avis, photos, lieux ajoutés et propositions de
                         modification déjà publiés restent visibles, mais ne
-                        sont plus associés à votre pseudo.
+                        sont plus associés à votre pseudo. Les informations
+                        de produits intégrées à la base de données y
+                        restent, comme dans les copies déjà diffusées sous
+                        licence ODbL.
                       </span>
                     </li>
                   </ul>
@@ -452,13 +552,68 @@ export default function Page() {
               <div className="prose text-gray-600 mb-5 leading-relaxed">
                 <p>
                   À l&apos;exception des contributions des
-                  utilisateur&middot;ice&middot;s (voir l&apos;article 7),
+                  utilisateur&middot;ice&middot;s (voir l&apos;article 7) et
+                  de la base de données des produits (ci-dessous),
                   l&apos;ensemble du contenu de l&apos;application (textes,
                   images, logos, design) est la propriété de{" "}
                   <span className="font-bold text-nowrap">{owner.name}</span>{" "}
                   et est protégé par les lois relatives à la propriété
                   intellectuelle. Toute reproduction non autorisée est
-                  interdite.
+                  interdite. Le code source de l&apos;application est publié
+                  sous licence libre GNU AGPL v3.
+                </p>
+                <p>
+                  La base de données des produits (code-barres, nom, marque,
+                  statut végane, raison pour laquelle un produit n&apos;est
+                  pas végane, biodynamie, ancienne recette, type de produit,
+                  ainsi que la liste des marques,
+                  leur maison mère et l&apos;indication boycott) est mise à
+                  disposition sous licence{" "}
+                  <a
+                    href="https://opendatacommons.org/licenses/odbl/1-0/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="border-b border-current/60"
+                  >
+                    Open Database License (ODbL) 1.0
+                  </a>
+                  , et son contenu sous licence{" "}
+                  <a
+                    href="https://opendatacommons.org/licenses/dbcl/1-0/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="border-b border-current/60"
+                  >
+                    Database Contents License (DbCL) 1.0
+                  </a>
+                  . Elle contient des informations issues d&apos;
+                  <a
+                    href="https://world.openfoodfacts.org"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="border-b border-current/60"
+                  >
+                    Open Food Facts
+                  </a>
+                  , disponibles sous licence ODbL. Elle est téléchargeable
+                  sur la page{" "}
+                  <Link
+                    href="/donnees-ouvertes"
+                    className="border-b border-current/60"
+                  >
+                    Données ouvertes
+                  </Link>
+                  . Vous pouvez la réutiliser aux conditions de cette licence détaillées
+                  sur cette page, notamment&nbsp;: afficher la mention qui
+                  cite {owner.name}, à côté des informations réutilisées, et
+                  diffuser sous la même licence toute base de données qui en
+                  dérive.
+                </p>
+                <p>
+                  Les signalements d&apos;erreur, les photos de produits, les
+                  réponses des marques, les avis, les lieux, les sélections et
+                  les autres contenus de l&apos;application ne font pas partie
+                  de cette base et ne sont pas diffusés sous cette licence.
                 </p>
               </div>
             </section>
@@ -660,16 +815,25 @@ export default function Page() {
               </h3>
               <div className="prose text-gray-600 mb-5 leading-relaxed">
                 <p>
-                  Nous pouvons modifier ces conditions à tout moment. Les
-                  modifications seront publiées sur cette page avec la date de
-                  mise à jour. L&apos;utilisation continue de
-                  l&apos;application après modification vaut acceptation des
-                  nouvelles conditions.
+                  Nous pouvons modifier ces conditions. Chaque version est
+                  datée en bas de cette page. En cas de modification
+                  importante, nous vous en informerons dans
+                  l&apos;application avant son entrée en vigueur&nbsp;; si
+                  vous avez un compte, nous pourrons vous demander
+                  d&apos;accepter la nouvelle version pour continuer à
+                  contribuer. Si vous ne l&apos;acceptez pas, vous pouvez
+                  cesser d&apos;utiliser l&apos;application et supprimer
+                  votre compte. Pour les autres modifications,
+                  l&apos;utilisation continue de l&apos;application vaut
+                  acceptation des nouvelles conditions.
                 </p>
               </div>
             </section>
 
-            <h2 className="text-2xl font-bold text-brand-700 mb-6 pb-2 border-b border-gray-200">
+            <h2
+              id="confidentialite"
+              className="text-2xl font-bold text-brand-700 mb-6 pb-2 border-b border-gray-200 scroll-mt-20"
+            >
               Politique de confidentialité
             </h2>
 
@@ -839,7 +1003,33 @@ export default function Page() {
                         titre, description, lieux choisis et vos notes sur
                         chacun, image de couverture facultative, ainsi que
                         les sélections qu&apos;on vous envoie et votre
-                        réponse.
+                        réponse&nbsp;;
+                      </span>
+                    </li>
+                    <li className="flex gap-3">
+                      <Check
+                        className="size-6 text-blue-500 shrink-0"
+                        strokeWidth={1}
+                      />
+                      <span>
+                        <span className="font-semibold">
+                          Acceptation des conditions&nbsp;:
+                        </span>{" "}
+                        la version des présentes conditions que vous avez
+                        acceptée et sa date, pour en garder la preuve&nbsp;;
+                      </span>
+                    </li>
+                    <li className="flex gap-3">
+                      <Check
+                        className="size-6 text-blue-500 shrink-0"
+                        strokeWidth={1}
+                      />
+                      <span>
+                        <span className="font-semibold">
+                          Nouvelles par e-mail (facultatif)&nbsp;:
+                        </span>{" "}
+                        votre accord pour en recevoir, ou son retrait, avec
+                        la date de chaque choix.
                       </span>
                     </li>
                   </ul>
@@ -947,7 +1137,24 @@ export default function Page() {
                       />
                       <span>
                         permettre la création et la gestion de votre compte
-                        utilisateur&middot;ice&nbsp;;
+                        utilisateur&middot;ice, et vous envoyer les e-mails
+                        qui le concernent (mot de passe, changement
+                        d&apos;adresse, évolution des présentes
+                        conditions)&nbsp;;
+                      </span>
+                    </li>
+                    <li className="flex gap-3">
+                      <Check
+                        className="size-6 text-blue-500 shrink-0"
+                        strokeWidth={1}
+                      />
+                      <span>
+                        vous envoyer des nouvelles de {owner.name} par e-mail
+                        (nouveautés de l&apos;application, parcours, appels
+                        au soutien), seulement si vous l&apos;avez
+                        accepté. Vous pouvez arrêter à tout moment dans les
+                        paramètres de l&apos;application ou avec le lien de
+                        désinscription présent dans chaque e-mail&nbsp;;
                       </span>
                     </li>
                     <li className="flex gap-3">
@@ -1169,7 +1376,10 @@ export default function Page() {
               <span className="italic">
                 Dernière mise à jour&nbsp;:
               </span>
-              <span>13 novembre 2026</span>
+              {/* The version every account accepts in the app: change
+                  CURRENT_TERMS_VERSION in 321vegan-api (models/user_consent.py)
+                  with it when the changes must be accepted again */}
+              <span>15 décembre 2026</span>
             </p>
           </footer>
         </div>
