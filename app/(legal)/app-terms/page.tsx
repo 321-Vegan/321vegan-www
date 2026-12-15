@@ -322,8 +322,8 @@ export default function Page() {
                         un accès aux outils de vérification ou de modération
                         peut être proposé à certaines personnes, selon des
                         critères définis par {owner.name}. Il ne change rien à
-                        ce qui précède&nbsp;: il reste facultatif et bénévole
-                        , n&apos;est assorti d&apos;aucune
+                        ce qui précède&nbsp;: il reste facultatif et
+                        bénévole, n&apos;est assorti d&apos;aucune
                         obligation, et peut être abandonné à tout moment ou
                         retiré par {owner.name}, notamment si les
                         vérifications ne sont pas exploitables&nbsp;;
