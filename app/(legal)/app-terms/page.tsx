@@ -836,6 +836,12 @@ export default function Page() {
             >
               Politique de confidentialité
             </h2>
+            {/* Its own date: the one at the bottom is the version of the
+                terms accepted in the app (CURRENT_TERMS_VERSION) */}
+            <p className="text-gray-500 italic -mt-3 mb-6">
+              Mise à jour le 18 décembre 2026&nbsp;: statistiques
+              d&apos;usage anonymes (point 6).
+            </p>
 
             <section className="mb-8">
               <h3 className="text-xl font-semibold text-ink mb-4">
@@ -1189,8 +1195,9 @@ export default function Page() {
                         strokeWidth={1}
                       />
                       <span>
-                        améliorer l&apos;expérience
-                        utilisateur&middot;ice.
+                        améliorer l&apos;expérience utilisateur&middot;ice,
+                        notamment grâce aux statistiques d&apos;usage
+                        anonymes décrites au point 6.
                       </span>
                     </li>
                   </ul>
@@ -1312,14 +1319,79 @@ export default function Page() {
 
             <section className="mb-8">
               <h3 className="text-xl font-semibold text-ink mb-4">
-                6. Cookies et technologies similaires
+                6. Statistiques d&apos;usage, cookies et traceurs
               </h3>
               <div className="prose text-gray-600 mb-5 leading-relaxed">
                 <p>
                   L&apos;application{" "}
                   <span className="font-bold text-nowrap">{owner.name}</span>{" "}
-                  n&apos;utilise pas de cookies ni d&apos;outils de suivi
-                  externes.
+                  n&apos;utilise ni cookies, ni publicité, ni outil de suivi
+                  d&apos;un tiers (Google, Facebook…).
+                </p>
+                <p>
+                  Pour l&apos;améliorer, nous mesurons son utilisation de
+                  façon anonyme, que vous ayez un compte ou non, avec Matomo,
+                  un logiciel libre installé sur notre propre serveur, en
+                  France. Sont mesurés&nbsp;:
+                </p>
+                <div className="bg-gray-50 rounded-lg p-6 my-2">
+                  <ul className="space-y-4 text-gray-600 leading-relaxed">
+                    <li className="flex gap-3">
+                      <Check
+                        className="size-6 text-blue-500 shrink-0"
+                        strokeWidth={1}
+                      />
+                      <span>
+                        les écrans consultés et le temps passé sur
+                        chacun&nbsp;;
+                      </span>
+                    </li>
+                    <li className="flex gap-3">
+                      <Check
+                        className="size-6 text-blue-500 shrink-0"
+                        strokeWidth={1}
+                      />
+                      <span>
+                        quelques actions&nbsp;: un scan et son résultat
+                        (sans le produit), une prise de B12 notée, un jour du
+                        parcours terminé, la consultation de l&apos;offre
+                        d&apos;abonnement et l&apos;appui sur
+                        «&nbsp;S&apos;abonner&nbsp;»&nbsp;;
+                      </span>
+                    </li>
+                    <li className="flex gap-3">
+                      <Check
+                        className="size-6 text-blue-500 shrink-0"
+                        strokeWidth={1}
+                      />
+                      <span>
+                        le type d&apos;appareil (téléphone ou tablette), la
+                        version principale de son système, sa langue et une
+                        ville approximative.
+                      </span>
+                    </li>
+                  </ul>
+                </div>
+                <p>
+                  Ces statistiques ne sont jamais liées à votre compte
+                  (ni e-mail, ni pseudo), ni partagées, ni utilisées à
+                  d&apos;autres fins. Votre adresse IP est tronquée avant
+                  tout enregistrement. L&apos;appareil est reconnu par un
+                  identifiant aléatoire, renouvelé tous les 13 mois. Les
+                  données détaillées sont supprimées après 6 mois&nbsp;:
+                  seules des statistiques globales sont conservées.
+                </p>
+                <p>
+                  Conformément aux recommandations de la CNIL sur la mesure
+                  d&apos;audience, elles ne demandent pas votre
+                  consentement, mais vous pouvez les refuser à tout moment
+                  dans l&apos;application&nbsp;:{" "}
+                  <span className="font-semibold">
+                    Paramètres &gt; Informations légales &gt; Statistiques
+                    d&apos;usage
+                  </span>
+                  . Plus rien n&apos;est alors envoyé et l&apos;identifiant
+                  de l&apos;appareil est effacé.
                 </p>
               </div>
             </section>
