@@ -1356,7 +1356,10 @@ export default function Page() {
                         (sans le produit), une prise de B12 notée, un jour du
                         parcours terminé, la consultation de l&apos;offre
                         d&apos;abonnement et l&apos;appui sur
-                        «&nbsp;S&apos;abonner&nbsp;»&nbsp;;
+                        «&nbsp;S&apos;abonner&nbsp;», l&apos;ouverture de la
+                        fiche d&apos;un restaurant ou d&apos;un magasin,
+                        d&apos;une catégorie du Vegandex ou du site d&apos;un
+                        partenaire&nbsp;;
                       </span>
                     </li>
                     <li className="flex gap-3">
